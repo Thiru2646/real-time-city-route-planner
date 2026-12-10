@@ -1,22 +1,15 @@
 # Real-Time City Route Planner — Big Data Project
 
-**Author:** Thirupathi Reddy  
-**Programme:** MSc Computer Science, University of East London  
+**Author:** Thirupathi Reddy
+**Programme:** MSc Computer Science, University of East London
 **Project type:** Placement-year Big Data project
 
 ## Live website
 
-After GitHub Pages is enabled, the website URL will be:
+The live website is:
 
 ```text
-https://YOUR-GITHUB-USERNAME.github.io/real-time-city-route-planner/
-```
-
-Replace `YOUR-GITHUB-USERNAME` with your GitHub username. For example, if your
-username is `thirupathi-reddy`, the URL is:
-
-```text
-https://thirupathi-reddy.github.io/real-time-city-route-planner/
+https://thiru2646.github.io/real-time-city-route-planner/
 ```
 
 ## What the project does
@@ -129,7 +122,7 @@ git init
 git add .
 git commit -m "Add real-time city route planner big data project"
 git branch -M main
-git remote add origin https://github.com/YOUR-GITHUB-USERNAME/real-time-city-route-planner.git
+git remote add origin https://github.com/thiru2646/real-time-city-route-planner.git
 git push -u origin main
 ```
 
@@ -144,7 +137,7 @@ git push -u origin main
 7. Wait a few minutes, then open:
 
 ```text
-https://YOUR-GITHUB-USERNAME.github.io/real-time-city-route-planner/
+https://thiru2646.github.io/real-time-city-route-planner/
 ```
 
 ## How route calculation works
