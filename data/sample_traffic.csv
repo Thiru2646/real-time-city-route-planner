@@ -1,0 +1,9 @@
+timestamp,segment,congestion,estimated_speed_kmh,vehicle_count
+2026-12-07T08:00:00Z,Liverpool Street - Stratford,0.62,22.4,318
+2026-12-07T08:01:00Z,Stratford - Canary Wharf,0.41,25.9,204
+2026-12-07T08:02:00Z,London Bridge - Waterloo,0.78,11.3,286
+2026-12-07T08:03:00Z,Waterloo - Westminster,0.55,14.4,171
+2026-12-07T08:04:00Z,Camden - King's Cross,0.36,20.4,143
+2026-12-07T08:05:00Z,King's Cross - Liverpool Street,0.48,18.9,229
+2026-12-07T08:06:00Z,Canary Wharf - London Bridge,0.44,23.8,198
+2026-12-07T08:07:00Z,Hammersmith - Westminster,0.51,19.6,176
