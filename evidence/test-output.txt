@@ -1,0 +1,10 @@
+test_congestion_update_increases_travel_time (test_route_engine.RoutePlannerTests.test_congestion_update_increases_travel_time) ... ok
+test_route_exists_and_starts_and_ends_correctly (test_route_engine.RoutePlannerTests.test_route_exists_and_starts_and_ends_correctly) ... ok
+test_same_start_and_destination (test_route_engine.RoutePlannerTests.test_same_start_and_destination) ... ok
+test_unknown_place_is_rejected (test_route_engine.RoutePlannerTests.test_unknown_place_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+exit_code=0
